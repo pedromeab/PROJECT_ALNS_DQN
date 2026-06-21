@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-05-18T20:23:17",
+  "duration_sec": 15739.071856,
+  "args": {
+    "families": "Solomon,B,E,F,Set A,X",
+    "max_instances_per_family": 3,
+    "instances_file": "C:\\Users\\pedro\\OneDrive\\Documentos\\Python\\Projeto_tese_v3\\doutorado_alns\\doutorado\\alns_dqn_project\\resultados_experimento_final_80_20_sem_xl\\split\\test_instances.csv",
+    "seeds": "42,43,44",
+    "model_path": "C:\\Users\\pedro\\OneDrive\\Documentos\\Python\\Projeto_tese_v3\\doutorado_alns\\doutorado\\alns_dqn_project\\resultados_experimento_final_80_20_sem_xl\\results_train\\modelo_dqn_final_80_20.pth",
+    "alns_params_mode": "default",
+    "dqn_policy_mode": "auto",
+    "use_3opt": false,
+    "execute": true,
+    "timeout_sec": 1800,
+    "workers": 4,
+    "output_dir": "C:\\Users\\pedro\\OneDrive\\Documentos\\Python\\Projeto_tese_v3\\doutorado_alns\\doutorado\\alns_dqn_project\\resultados_experimento_final_80_20_sem_xl\\benchmark_test",
+    "compare_output_dir": ""
+  },
+  "families_selected": [
+    "Solomon",
+    "B",
+    "E",
+    "F",
+    "M",
+    "P",
+    "Set A",
+    "DIMACS",
+    "Golden",
+    "X"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "matrix_csv": "C:\\Users\\pedro\\OneDrive\\Documentos\\Python\\Projeto_tese_v3\\doutorado_alns\\doutorado\\alns_dqn_project\\resultados_experimento_final_80_20_sem_xl\\benchmark_test\\benchmark_matrix.csv",
+  "summary_csv": "C:\\Users\\pedro\\OneDrive\\Documentos\\Python\\Projeto_tese_v3\\doutorado_alns\\doutorado\\alns_dqn_project\\resultados_experimento_final_80_20_sem_xl\\benchmark_test\\benchmark_summary.csv",
+  "all_results_csv": "C:\\Users\\pedro\\OneDrive\\Documentos\\Python\\Projeto_tese_v3\\doutorado_alns\\doutorado\\alns_dqn_project\\resultados_experimento_final_80_20_sem_xl\\benchmark_test\\benchmark_all_results.csv",
+  "compare_output_dir": "C:\\Users\\pedro\\OneDrive\\Documentos\\Python\\Projeto_tese_v3\\doutorado_alns\\doutorado\\alns_dqn_project\\resultados_experimento_final_80_20_sem_xl\\benchmark_test\\compare_runs",
+  "n_rows": 153
+}

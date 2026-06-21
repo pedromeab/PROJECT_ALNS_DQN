@@ -1,0 +1,174 @@
+idx,status,episodes_planned,episodes_logged_csv,size_key,instance_name,instance_path
+1,done,7,7,19,P-n19-k2.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\P\P\P-n19-k2.vrp
+2,done,7,7,20,P-n20-k2.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\P\P\P-n20-k2.vrp
+3,done,7,7,21,P-n21-k2.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\P\P\P-n21-k2.vrp
+4,done,7,7,22,E-n22-k4.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\E\E\E-n22-k4.vrp
+5,done,7,7,22,P-n22-k2.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\P\P\P-n22-k2.vrp
+6,done,7,7,22,P-n22-k8.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\P\P\P-n22-k8.vrp
+7,done,7,7,23,P-n23-k8.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\P\P\P-n23-k8.vrp
+8,done,7,7,30,E-n30-k3.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\E\E\E-n30-k3.vrp
+9,done,7,7,31,B-n31-k5.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n31-k5.vrp
+10,done,7,7,32,A-n32-k5.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n32-k5.vrp
+11,done,7,7,33,A-n33-k5.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n33-k5.vrp
+12,done,7,7,33,A-n33-k6.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n33-k6.vrp
+13,done,7,7,34,B-n34-k5.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n34-k5.vrp
+14,done,7,7,35,B-n35-k5.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n35-k5.vrp
+15,done,7,7,36,A-n36-k5.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n36-k5.vrp
+16,done,7,7,37,A-n37-k6.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n37-k6.vrp
+17,done,7,7,38,A-n38-k5.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n38-k5.vrp
+18,done,7,7,38,B-n38-k6.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n38-k6.vrp
+19,done,7,7,39,A-n39-k5.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n39-k5.vrp
+20,done,7,7,39,B-n39-k5.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n39-k5.vrp
+21,done,7,7,40,P-n40-k5.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\P\P\P-n40-k5.vrp
+22,done,7,7,41,B-n41-k6.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n41-k6.vrp
+23,done,7,7,43,B-n43-k6.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n43-k6.vrp
+24,done,7,7,44,A-n44-k6.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n44-k6.vrp
+25,done,7,7,45,A-n45-k6.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n45-k6.vrp
+26,done,7,7,45,A-n45-k7.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n45-k7.vrp
+27,done,7,7,45,B-n45-k5.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n45-k5.vrp
+28,done,7,7,45,B-n45-k6.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n45-k6.vrp
+29,done,7,7,45,P-n45-k5.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\P\P\P-n45-k5.vrp
+30,done,7,7,46,A-n46-k7.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n46-k7.vrp
+31,done,7,7,48,A-n48-k7.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n48-k7.vrp
+32,done,7,7,50,B-n50-k8.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n50-k8.vrp
+33,done,7,7,50,P-n50-k10.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\P\P\P-n50-k10.vrp
+34,done,7,7,50,P-n50-k8.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\P\P\P-n50-k8.vrp
+35,done,7,7,51,B-n51-k7.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n51-k7.vrp
+36,done,7,7,51,E-n51-k5.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\E\E\E-n51-k5.vrp
+37,done,7,7,51,P-n51-k10.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\P\P\P-n51-k10.vrp
+38,done,7,7,53,A-n53-k7.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n53-k7.vrp
+39,done,7,7,54,A-n54-k7.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n54-k7.vrp
+40,done,7,7,55,A-n55-k9.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n55-k9.vrp
+41,done,7,7,55,P-n55-k15.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\P\P\P-n55-k15.vrp
+42,done,7,7,55,P-n55-k8.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\P\P\P-n55-k8.vrp
+43,done,7,7,57,B-n57-k7.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n57-k7.vrp
+44,done,7,7,57,B-n57-k9.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n57-k9.vrp
+45,done,7,7,62,A-n62-k8.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n62-k8.vrp
+46,done,7,7,63,A-n63-k9.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n63-k9.vrp
+47,done,7,7,64,A-n64-k9.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n64-k9.vrp
+48,done,7,7,64,B-n64-k9.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n64-k9.vrp
+49,done,7,7,65,P-n65-k10.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\P\P\P-n65-k10.vrp
+50,done,7,7,67,B-n67-k10.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n67-k10.vrp
+51,done,7,7,68,B-n68-k9.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n68-k9.vrp
+52,done,7,7,70,P-n70-k10.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\P\P\P-n70-k10.vrp
+53,done,7,7,76,E-n76-k10.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\E\E\E-n76-k10.vrp
+54,done,7,7,76,E-n76-k14.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\E\E\E-n76-k14.vrp
+55,done,7,7,76,E-n76-k7.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\E\E\E-n76-k7.vrp
+56,done,7,7,76,P-n76-k5.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\P\P\P-n76-k5.vrp
+57,done,7,7,78,B-n78-k10.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\B\B\B-n78-k10.vrp
+58,done,7,7,80,A-n80-k10.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\A\A\A-n80-k10.vrp
+59,done,7,7,101,E-n101-k14.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\E\E\E-n101-k14.vrp
+60,done,7,7,101,E-n101-k8.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\E\E\E-n101-k8.vrp
+61,done,7,7,110,X-n110-k13.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n110-k13.vrp
+62,done,7,7,112,R112-200 copy.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\R112-200 copy.txt
+63,done,7,7,115,X-n115-k10.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n115-k10.vrp
+64,done,7,7,121,M-n121-k7.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\M\M\M-n121-k7.vrp
+65,done,7,7,125,X-n125-k30.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n125-k30.vrp
+66,done,7,7,129,X-n129-k18.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n129-k18.vrp
+67,done,7,7,135,F-n135-k7.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\F\F\F-n135-k7.vrp
+68,done,7,7,143,X-n143-k7.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n143-k7.vrp
+69,done,7,7,148,X-n148-k46.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n148-k46.vrp
+70,done,7,7,151,M-n151-k12.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\M\M\M-n151-k12.vrp
+71,done,7,7,153,X-n153-k22.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n153-k22.vrp
+72,done,7,7,162,X-n162-k11.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n162-k11.vrp
+73,done,7,7,167,X-n167-k10.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n167-k10.vrp
+74,done,7,7,176,X-n176-k26.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n176-k26.vrp
+75,done,7,7,181,X-n181-k23.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n181-k23.vrp
+76,done,7,7,190,X-n190-k8.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n190-k8.vrp
+77,done,7,7,195,X-n195-k51.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n195-k51.vrp
+78,done,7,7,200,C102-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\C102-200.txt
+79,done,7,7,200,C103-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\C103-200.txt
+80,done,7,7,200,C104-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\C104-200.txt
+81,done,7,7,200,C105-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\C105-200.txt
+82,done,7,7,200,C106-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\C106-200.txt
+83,done,7,7,200,C108-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\C108-200.txt
+84,done,7,7,200,C109-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\C109-200.txt
+85,done,7,7,200,M-n200-k16.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\M\M\M-n200-k16.vrp
+86,done,7,7,200,M-n200-k17.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Gerais\M\M\M-n200-k17.vrp
+87,done,7,7,200,O102-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\O102-200.txt
+88,done,7,7,200,O103-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\O103-200.txt
+89,done,7,7,200,O104-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\O104-200.txt
+90,done,7,7,200,R102-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\R102-200.txt
+91,done,7,7,200,R103-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\R103-200.txt
+92,done,7,7,200,R104-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\R104-200.txt
+93,done,7,7,200,R106-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\R106-200.txt
+94,done,7,7,200,R107-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\R107-200.txt
+95,done,7,7,200,R108-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\R108-200.txt
+96,done,7,7,200,R110-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\R110-200.txt
+97,done,7,7,200,R111-200.txt,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias Solomon\R111-200.txt
+98,done,7,7,200,X-n200-k36.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n200-k36.vrp
+99,done,7,7,201,Golden_5.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\Golden\Golden\Golden_5.vrp
+100,done,7,7,209,X-n209-k16.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n209-k16.vrp
+101,done,7,7,214,X-n214-k11.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n214-k11.vrp
+102,done,7,7,219,X-n219-k73.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n219-k73.vrp
+103,done,7,7,223,X-n223-k34.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n223-k34.vrp
+104,done,7,7,228,X-n228-k23.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n228-k23.vrp
+105,done,7,7,241,Golden_1.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\Golden\Golden\Golden_1.vrp
+106,done,7,7,241,Golden_17.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\Golden\Golden\Golden_17.vrp
+107,done,7,7,242,ORTEC-n242-k12.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\DIMACS\DIMACS\ORTEC-n242-k12.vrp
+108,done,7,7,253,Golden_13.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\Golden\Golden\Golden_13.vrp
+109,done,7,7,256,X-n256-k16.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n256-k16.vrp
+110,done,7,7,266,X-n266-k58.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n266-k58.vrp
+111,done,7,7,270,X-n270-k35.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n270-k35.vrp
+112,done,7,7,275,X-n275-k28.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n275-k28.vrp
+113,done,7,7,280,X-n280-k17.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n280-k17.vrp
+114,done,7,7,281,Golden_6.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\Golden\Golden\Golden_6.vrp
+115,done,7,7,284,X-n284-k15.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n284-k15.vrp
+116,done,7,7,298,X-n298-k31.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n298-k31.vrp
+117,done,7,7,301,Golden_18.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\Golden\Golden\Golden_18.vrp
+118,done,7,7,303,X-n303-k21.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n303-k21.vrp
+119,done,7,7,321,Golden_14.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\Golden\Golden\Golden_14.vrp
+120,done,7,7,322,X-n322-k28.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n322-k28.vrp
+121,done,7,7,323,ORTEC-n323-k21.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\DIMACS\DIMACS\ORTEC-n323-k21.vrp
+122,done,7,7,331,X-n331-k15.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n331-k15.vrp
+123,done,7,7,336,X-n336-k84.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n336-k84.vrp
+124,done,7,7,344,X-n344-k43.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n344-k43.vrp
+125,done,7,7,351,X-n351-k40.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n351-k40.vrp
+126,done,7,7,359,X-n359-k29.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n359-k29.vrp
+127,done,7,7,361,Golden_19.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\Golden\Golden\Golden_19.vrp
+128,done,7,7,361,Golden_7.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\Golden\Golden\Golden_7.vrp
+129,done,7,7,367,X-n367-k17.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n367-k17.vrp
+130,done,7,7,376,X-n376-k94.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n376-k94.vrp
+131,done,7,7,384,X-n384-k52.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n384-k52.vrp
+132,done,7,7,393,X-n393-k38.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n393-k38.vrp
+133,done,7,7,397,Golden_15.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\Golden\Golden\Golden_15.vrp
+134,done,7,7,401,Golden_3.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\Golden\Golden\Golden_3.vrp
+135,done,7,7,401,Loggi-n401-k23.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\DIMACS\DIMACS\Loggi-n401-k23.vrp
+136,done,7,7,401,X-n401-k29.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n401-k29.vrp
+137,done,7,7,411,X-n411-k19.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n411-k19.vrp
+138,done,7,7,429,X-n429-k61.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n429-k61.vrp
+139,done,7,7,439,X-n439-k37.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n439-k37.vrp
+140,done,7,7,441,Golden_8.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\Golden\Golden\Golden_8.vrp
+141,done,7,7,449,X-n449-k29.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n449-k29.vrp
+142,done,7,7,459,X-n459-k26.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n459-k26.vrp
+143,in_progress,7,,480,X-n480-k70.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n480-k70.vrp
+144,pending,7,,481,Golden_16.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\Golden\Golden\Golden_16.vrp
+145,pending,7,,491,X-n491-k59.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n491-k59.vrp
+146,pending,7,,501,Loggi-n501-k24.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\DIMACS\DIMACS\Loggi-n501-k24.vrp
+147,pending,7,,510,ORTEC-n510-k23.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\DIMACS\DIMACS\ORTEC-n510-k23.vrp
+148,pending,7,,513,X-n513-k21.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n513-k21.vrp
+149,pending,7,,524,X-n524-k153.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n524-k153.vrp
+150,pending,7,,536,X-n536-k96.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n536-k96.vrp
+151,pending,7,,548,X-n548-k50.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n548-k50.vrp
+152,pending,7,,573,X-n573-k30.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n573-k30.vrp
+153,pending,7,,586,X-n586-k159.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n586-k159.vrp
+154,pending,7,,599,X-n599-k92.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n599-k92.vrp
+155,pending,7,,601,Loggi-n601-k19.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\DIMACS\DIMACS\Loggi-n601-k19.vrp
+156,pending,7,,601,Loggi-n601-k42.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\DIMACS\DIMACS\Loggi-n601-k42.vrp
+157,pending,7,,655,X-n655-k131.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n655-k131.vrp
+158,pending,7,,670,X-n670-k130.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n670-k130.vrp
+159,pending,7,,685,X-n685-k75.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n685-k75.vrp
+160,pending,7,,701,ORTEC-n701-k64.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\DIMACS\DIMACS\ORTEC-n701-k64.vrp
+161,pending,7,,701,X-n701-k44.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n701-k44.vrp
+162,pending,7,,716,X-n716-k35.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n716-k35.vrp
+163,pending,6,,733,X-n733-k159.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n733-k159.vrp
+164,pending,6,,749,X-n749-k98.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n749-k98.vrp
+165,pending,6,,783,X-n783-k48.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n783-k48.vrp
+166,pending,6,,819,X-n819-k171.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n819-k171.vrp
+167,pending,6,,837,X-n837-k142.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n837-k142.vrp
+168,pending,6,,856,X-n856-k95.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n856-k95.vrp
+169,pending,6,,916,X-n916-k207.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n916-k207.vrp
+170,pending,6,,936,X-n936-k151.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n936-k151.vrp
+171,pending,6,,979,X-n979-k58.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n979-k58.vrp
+172,pending,6,,1001,Loggi-n1001-k31.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\DIMACS\DIMACS\Loggi-n1001-k31.vrp
+173,pending,6,,1001,X-n1001-k43.vrp,C:\Users\pedro\OneDrive\Documentos\Python\Projeto_tese_v3\doutorado_alns\doutorado\alns_dqn_project\data\Instancias de grande porte\X\X-n1001-k43.vrp

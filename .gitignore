@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.idea/
+
+# Local outputs generated when rerunning experiments.
+results/
+resultados_experimento_final_80_20_sem_xl/**/compare_runs/
+figures/generated_all_candidates/
+
+# Temporary logs and local scratch files.
+*.tmp
+*.bak
+*.swp
+temp_*

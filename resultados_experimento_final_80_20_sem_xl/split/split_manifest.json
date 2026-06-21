@@ -1,0 +1,94 @@
+{
+  "families": [
+    "Solomon",
+    "B",
+    "E",
+    "F",
+    "M",
+    "P",
+    "Set A",
+    "DIMACS",
+    "Golden",
+    "X"
+  ],
+  "max_instances_per_family": 0,
+  "test_ratio": 0.2,
+  "seed": 42,
+  "train_csv": "C:\\Users\\pedro\\OneDrive\\Documentos\\Python\\Projeto_tese_v3\\doutorado_alns\\doutorado\\alns_dqn_project\\resultados_experimento_final_80_20_sem_xl\\split\\train_instances.csv",
+  "test_csv": "C:\\Users\\pedro\\OneDrive\\Documentos\\Python\\Projeto_tese_v3\\doutorado_alns\\doutorado\\alns_dqn_project\\resultados_experimento_final_80_20_sem_xl\\split\\test_instances.csv",
+  "summary_csv": "C:\\Users\\pedro\\OneDrive\\Documentos\\Python\\Projeto_tese_v3\\doutorado_alns\\doutorado\\alns_dqn_project\\resultados_experimento_final_80_20_sem_xl\\split\\split_summary.csv",
+  "n_train": 203,
+  "n_test": 51,
+  "summary": [
+    {
+      "family": "Solomon",
+      "selected_instances": 27,
+      "train_instances": 22,
+      "test_instances": 5,
+      "test_ratio_effective": 0.185185
+    },
+    {
+      "family": "B",
+      "selected_instances": 23,
+      "train_instances": 18,
+      "test_instances": 5,
+      "test_ratio_effective": 0.217391
+    },
+    {
+      "family": "E",
+      "selected_instances": 13,
+      "train_instances": 10,
+      "test_instances": 3,
+      "test_ratio_effective": 0.230769
+    },
+    {
+      "family": "F",
+      "selected_instances": 3,
+      "train_instances": 2,
+      "test_instances": 1,
+      "test_ratio_effective": 0.333333
+    },
+    {
+      "family": "M",
+      "selected_instances": 5,
+      "train_instances": 4,
+      "test_instances": 1,
+      "test_ratio_effective": 0.2
+    },
+    {
+      "family": "P",
+      "selected_instances": 24,
+      "train_instances": 19,
+      "test_instances": 5,
+      "test_ratio_effective": 0.208333
+    },
+    {
+      "family": "Set A",
+      "selected_instances": 27,
+      "train_instances": 22,
+      "test_instances": 5,
+      "test_ratio_effective": 0.185185
+    },
+    {
+      "family": "DIMACS",
+      "selected_instances": 12,
+      "train_instances": 10,
+      "test_instances": 2,
+      "test_ratio_effective": 0.166667
+    },
+    {
+      "family": "Golden",
+      "selected_instances": 20,
+      "train_instances": 16,
+      "test_instances": 4,
+      "test_ratio_effective": 0.2
+    },
+    {
+      "family": "X",
+      "selected_instances": 100,
+      "train_instances": 80,
+      "test_instances": 20,
+      "test_ratio_effective": 0.2
+    }
+  ]
+}

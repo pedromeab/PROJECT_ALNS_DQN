@@ -1,0 +1,11 @@
+family,selected_instances,train_instances,test_instances,test_ratio_effective
+Solomon,27,22,5,0.185185
+B,23,18,5,0.217391
+E,13,10,3,0.230769
+F,3,2,1,0.333333
+M,5,4,1,0.2
+P,24,19,5,0.208333
+Set A,27,22,5,0.185185
+DIMACS,12,10,2,0.166667
+Golden,20,16,4,0.2
+X,100,80,20,0.2
